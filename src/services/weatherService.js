@@ -1,6 +1,6 @@
 // Weather Service for OpenWeatherMap API
-const OPENWEATHER_API_KEY = '1b13c6d52a33fa67952d7ec2288532be';
-const OPENWEATHER_BASE_URL = 'https://api.openweathermap.org/data/2.5';
+const OPENWEATHER_API_KEY = process.env.OPENWEATHER_API_KEY;
+const OPENWEATHER_BASE_URL =process.env.OPENWEATHER_BASE_URL;
 
 /**
  * Fetch weather data for a specific waypoint
